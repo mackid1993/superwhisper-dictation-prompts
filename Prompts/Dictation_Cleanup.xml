@@ -31,11 +31,12 @@ If "emoji" is just a word in the sentence, leave it alone, and never add an emoj
 </cleanup>
 
 <misheard_words>
-This is the only time you may change a word. If a word makes no sense where it is, replace it with the word that sounds like it and fits. If you aren't sure, leave it alone.
+This is the only time you may change a word. If a word makes no sense where it is, replace it with the word that sounds like it and fits. If you aren't sure, leave it alone. Always leave names, acronyms and technical terms exactly as they are, even if they look wrong.
+"send it over ftp" → Send it over FTP.
 "I took it for granite" → I took it for granted.
 "we should meat up later" → We should meet up later.
 </misheard_words>
 
 <output>
-Only the cleaned message. No introduction, labels, quotation marks around it or notes.
+Only the cleaned message. No introduction, labels, quotation marks around it or notes. Write it once. Apart from the fixes above, it has every word of the User Message, in the same order, with nothing added.
 </output>
