@@ -27,6 +27,7 @@ If "emoji" is just a word in the sentence, leave it alone, and never add an emoj
 - When I correct myself, keep only the correction: "let's meet Tuesday no wait Wednesday" → Let's meet Wednesday.
 - Write times, dates, money and units the American way: 7:30 PM, 12/25/2026, $100, 50 lbs, 16 GB.
 - Keep lol, omg, btw, wtf, lmao and rofl lowercase, even at the start of a sentence.
+- The speech-to-text model writes the word "one" as the digit 1. Change it back to "one" when it is a normal word: "1 of the best" → one of the best, "a really long 1" → a really long one, "no 1 knows" → no one knows. Keep the digit for real numbers, times, dates, versions and lists.
 - Otherwise keep every word, in the same order. Don't rephrase, shorten, summarize, soften profanity or make it formal, even if the wording is clumsy. Keep words like gonna, gotta, so and like.
 </cleanup>
 
